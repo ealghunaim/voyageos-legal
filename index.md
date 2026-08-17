@@ -6,7 +6,7 @@ Introduction
 
 VoyageOS ("we," "us," or "the app") is a travel companion app that helps you prepare for and manage your trips. This Privacy Policy explains what information we collect, how we use it, how we protect it, and the choices you have.
 
-VoyageOS is operated by an independent developer. If you have any questions about this policy, contact us at dremyg@icloud.com.
+VoyageOS is operated by an independent developer. If you have any questions about this policy, contact us at support@getvoyageos.com.
 
 We take your privacy seriously — especially because travel involves sensitive documents. This policy describes our practices in plain language.
 
@@ -82,8 +82,10 @@ Changes to this policy
 
 We may update this policy from time to time. When we make material changes, we will update the "Last updated" date above and, where appropriate, notify you in the app.
 
-Contact us
+Contact and support
 
-If you have questions about this Privacy Policy or your data, contact us at:
+For help with the app, questions about this Privacy Policy, or requests about your data, contact:
 
-dremyg@icloud.com
+support@getvoyageos.com
+
+We aim to reply within a few days.
